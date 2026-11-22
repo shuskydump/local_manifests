@@ -20,4 +20,8 @@
   <project name="proprietary_vendor_google_husky" path="vendor/google/husky" remote="shuskydump" revision="lineage-24.0" />
   <project name="proprietary_vendor_google_shiba" path="vendor/google/shiba" remote="shuskydump" revision="lineage-24.0" />
 
+  <!-- Sony Dolby Atmos & UI -->
+  <project name="proprietary_vendor_sony_dolby" path="vendor/sony/dolby" remote="shuskydump" revision="seventeen" />
+  <project name="android_packages_apps_LunarisDolby" path="packages/apps/LunarisDolby" remote="shuskydump" revision="seventeen" />
+
 </manifest>

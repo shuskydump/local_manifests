@@ -65,9 +65,15 @@ git clone https://github.com/shuskydump/proprietary_vendor_google_husky.git -b l
 git clone https://github.com/shuskydump/proprietary_vendor_google_shiba.git -b lineage-24.0 vendor/google/shiba
 ```
 
+### Sony Dolby Atmos & UI
+```bash
+git clone https://github.com/shuskydump/proprietary_vendor_sony_dolby.git -b seventeen vendor/sony/dolby
+git clone https://github.com/shuskydump/android_packages_apps_LunarisDolby.git -b seventeen packages/apps/LunarisDolby
+```
+
 ---
 
-### Single Copy-Paste Block (All 8 Repositories)
+### Single Copy-Paste Block (All 10 Repositories)
 
 ```bash
 git clone https://github.com/shuskydump/android_device_google_akita.git -b 17.0 device/google/akita && \
@@ -77,7 +83,9 @@ git clone https://github.com/shuskydump/android_device_google_akita-kernels.git 
 git clone https://github.com/shuskydump/android_device_google_shusky-kernels.git -b 17.0 device/google/shusky-kernels && \
 git clone https://github.com/shuskydump/proprietary_vendor_google_akita.git -b lineage-24.0 vendor/google/akita && \
 git clone https://github.com/shuskydump/proprietary_vendor_google_husky.git -b lineage-24.0 vendor/google/husky && \
-git clone https://github.com/shuskydump/proprietary_vendor_google_shiba.git -b lineage-24.0 vendor/google/shiba
+git clone https://github.com/shuskydump/proprietary_vendor_google_shiba.git -b lineage-24.0 vendor/google/shiba && \
+git clone https://github.com/shuskydump/proprietary_vendor_sony_dolby.git -b seventeen vendor/sony/dolby && \
+git clone https://github.com/shuskydump/android_packages_apps_LunarisDolby.git -b seventeen packages/apps/LunarisDolby
 ```
 
 ---
@@ -94,3 +102,5 @@ git clone https://github.com/shuskydump/proprietary_vendor_google_shiba.git -b l
 | 6 | `vendor/google/akita` | [`proprietary_vendor_google_akita`](https://github.com/shuskydump/proprietary_vendor_google_akita) | `lineage-24.0` |
 | 7 | `vendor/google/husky` | [`proprietary_vendor_google_husky`](https://github.com/shuskydump/proprietary_vendor_google_husky) | `lineage-24.0` |
 | 8 | `vendor/google/shiba` | [`proprietary_vendor_google_shiba`](https://github.com/shuskydump/proprietary_vendor_google_shiba) | `lineage-24.0` |
+| 9 | `vendor/sony/dolby` | [`proprietary_vendor_sony_dolby`](https://github.com/shuskydump/proprietary_vendor_sony_dolby) | `seventeen` |
+| 10 | `packages/apps/LunarisDolby` | [`android_packages_apps_LunarisDolby`](https://github.com/shuskydump/android_packages_apps_LunarisDolby) | `seventeen` |

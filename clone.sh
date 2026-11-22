@@ -20,12 +20,14 @@ REPOS=(
     "proprietary_vendor_google_akita:vendor/google/akita:lineage-24.0"
     "proprietary_vendor_google_husky:vendor/google/husky:lineage-24.0"
     "proprietary_vendor_google_shiba:vendor/google/shiba:lineage-24.0"
+    "proprietary_vendor_sony_dolby:vendor/sony/dolby:seventeen"
+    "android_packages_apps_LunarisDolby:packages/apps/LunarisDolby:seventeen"
 )
 
 BASE_URL="https://github.com/shuskydump"
 
 echo "=========================================================="
-echo " Cloning all 8 repositories for Pixel 8 / 8 Pro / 8a (zuma)..."
+echo " Cloning all 10 repositories for Pixel 8 / 8 Pro / 8a (zuma)..."
 echo " Base Org: $BASE_URL"
 echo "=========================================================="
 
