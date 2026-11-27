@@ -10,8 +10,6 @@ REPOS=(
     "vendor/google/akita:lineage-24.0"
     "vendor/google/husky:lineage-24.0"
     "vendor/google/shiba:lineage-24.0"
-    "vendor/sony/dolby:seventeen"
-    "packages/apps/LunarisDolby:seventeen"
 )
 
 echo "=========================================================="

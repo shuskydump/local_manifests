@@ -20,8 +20,6 @@ REPOS=(
     "proprietary_vendor_google_akita:vendor/google/akita:lineage-24.0"
     "proprietary_vendor_google_husky:vendor/google/husky:lineage-24.0"
     "proprietary_vendor_google_shiba:vendor/google/shiba:lineage-24.0"
-    "proprietary_vendor_sony_dolby:vendor/sony/dolby:seventeen"
-    "android_packages_apps_LunarisDolby:packages/apps/LunarisDolby:seventeen"
 )
 
 BASE_URL="https://github.com/shuskydump"
