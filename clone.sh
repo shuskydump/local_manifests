@@ -5,10 +5,17 @@ set -e
 # Target Organization: https://github.com/shuskydump
 
 DEPTH_ARG=""
+DEFAULT_VENDOR_DEPTH="--depth 1"
+
 if [ "$1" == "--depth" ] && [ -n "$2" ]; then
     DEPTH_ARG="--depth $2"
+    DEFAULT_VENDOR_DEPTH="--depth $2"
+elif [ "$1" == "--full" ]; then
+    DEPTH_ARG=""
+    DEFAULT_VENDOR_DEPTH=""
 elif [ "$1" == "--shallow" ]; then
     DEPTH_ARG="--depth 1"
+    DEFAULT_VENDOR_DEPTH="--depth 1"
 fi
 
 REPOS=(
@@ -25,19 +32,27 @@ REPOS=(
 BASE_URL="https://github.com/shuskydump"
 
 echo "=========================================================="
-echo " Cloning all 10 repositories for Pixel 8 / 8 Pro / 8a (zuma)..."
+echo " Cloning repositories for Pixel 8 / 8 Pro / 8a (zuma)..."
 echo " Base Org: $BASE_URL"
 echo "=========================================================="
 
 for item in "${REPOS[@]}"; do
     IFS=":" read -r NAME DEST BRANCH <<< "$item"
 
+    # Vendor and kernel repos clone with depth 1 by default unless --full or explicit depth is mentioned
+    REPO_DEPTH="$DEPTH_ARG"
+    if [ -z "$REPO_DEPTH" ] && [ "$1" != "--full" ]; then
+        if [[ "$DEST" == vendor/* || "$DEST" == *kernels* ]]; then
+            REPO_DEPTH="$DEFAULT_VENDOR_DEPTH"
+        fi
+    fi
+
     if [ -d "$DEST/.git" ]; then
         echo " [SKIP] $DEST already exists."
     else
-        echo " [CLONE] $NAME ($BRANCH) -> $DEST"
+        echo " [CLONE] $NAME ($BRANCH) -> $DEST ${REPO_DEPTH:-(full)}"
         mkdir -p "$(dirname "$DEST")"
-        git clone --progress -b "$BRANCH" --single-branch $DEPTH_ARG "$BASE_URL/$NAME.git" "$DEST"
+        git clone --progress -b "$BRANCH" --single-branch $REPO_DEPTH "$BASE_URL/$NAME.git" "$DEST"
     fi
 done
 
