@@ -1,6 +1,6 @@
 # Pixel 8 Series / Tensor G3 (`shusky` / `akita` / `zuma`) - Local Manifest
 
-Local manifests and manual clone commands to set up all device, vendor, and kernel trees needed for Pixel 8 (`akita`), Pixel 8 Pro (`husky`), and Pixel 8a (`shiba`) on Google Tensor G3 (`zuma`).
+Local manifests and manual clone commands to set up all device, vendor, and kernel trees needed for Pixel 8 (`shiba`), Pixel 8 Pro (`husky`), and Pixel 8a (`akita`) on Google Tensor G3 (`zuma`).
 
 All repositories are hosted under the [**shuskydump**](https://github.com/shuskydump) organization.
 
