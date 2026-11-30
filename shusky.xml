@@ -10,6 +10,10 @@
   <remove-project name="platform/hardware/google/interfaces" />
   <project name="android_hardware_google_interfaces" path="hardware/google/interfaces" remote="shuskydump" revision="seventeen" />
 
+  <!-- Settings with Face Enrollment resolution fix -->
+  <remove-project name="platform/packages/apps/Settings" />
+  <project name="android_packages_apps_Settings" path="packages/apps/Settings" remote="shuskydump" revision="seventeen" />
+
   <!-- Device Trees -->
   <project name="android_device_google_akita" path="device/google/akita" remote="shuskydump" revision="seventeen" />
   <project name="android_device_google_shusky" path="device/google/shusky" remote="shuskydump" revision="seventeen" />
