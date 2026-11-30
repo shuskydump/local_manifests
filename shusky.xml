@@ -4,20 +4,20 @@
   <!-- Remote for shuskydump -->
   <remote name="shuskydump"
           fetch="https://github.com/shuskydump"
-          revision="lineage-24.0" />
+          revision="seventeen" />
 
   <!-- Device Trees -->
-  <project name="android_device_google_akita" path="device/google/akita" remote="shuskydump" revision="lineage-24.0" />
-  <project name="android_device_google_shusky" path="device/google/shusky" remote="shuskydump" revision="lineage-24.0" />
-  <project name="android_device_google_zuma" path="device/google/zuma" remote="shuskydump" revision="lineage-24.0" />
+  <project name="android_device_google_akita" path="device/google/akita" remote="shuskydump" revision="seventeen" />
+  <project name="android_device_google_shusky" path="device/google/shusky" remote="shuskydump" revision="seventeen" />
+  <project name="android_device_google_zuma" path="device/google/zuma" remote="shuskydump" revision="seventeen" />
 
   <!-- Device Kernels -->
-  <project name="android_device_google_akita-kernels" path="device/google/akita-kernels" remote="shuskydump" revision="lineage-24.0" clone-depth="1" />
-  <project name="android_device_google_shusky-kernels" path="device/google/shusky-kernels" remote="shuskydump" revision="lineage-24.0" clone-depth="1" />
+  <project name="android_device_google_akita-kernels" path="device/google/akita-kernels" remote="shuskydump" revision="17.0" clone-depth="1" />
+  <project name="android_device_google_shusky-kernels" path="device/google/shusky-kernels" remote="shuskydump" revision="17.0" clone-depth="1" />
 
   <!-- Proprietary Vendor Blobs -->
-  <project name="proprietary_vendor_google_akita" path="vendor/google/akita" remote="shuskydump" revision="lineage-24.0" clone-depth="1" />
-  <project name="proprietary_vendor_google_husky" path="vendor/google/husky" remote="shuskydump" revision="lineage-24.0" clone-depth="1" />
-  <project name="proprietary_vendor_google_shiba" path="vendor/google/shiba" remote="shuskydump" revision="lineage-24.0" clone-depth="1" />
+  <project name="proprietary_vendor_google_akita" path="vendor/google/akita" remote="shuskydump" revision="seventeen" clone-depth="1" />
+  <project name="proprietary_vendor_google_husky" path="vendor/google/husky" remote="shuskydump" revision="seventeen" clone-depth="1" />
+  <project name="proprietary_vendor_google_shiba" path="vendor/google/shiba" remote="shuskydump" revision="seventeen" clone-depth="1" />
 
 </manifest>
