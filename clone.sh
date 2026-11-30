@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -e
 
-# Google Tensor G3 / Pixel 8 Series (akita, husky, shiba, zuma) Dependencies Clone Script
+# Google Tensor G3 / Pixel 8 Series (akita, husky, shiba, zuma) Dependencies Clone Script for YAAP
 # Branch: seventeen | Target Organization: https://github.com/shuskydump
 
 DEPTH_ARG=""
@@ -32,8 +32,8 @@ REPOS=(
 BASE_URL="https://github.com/shuskydump"
 
 echo "=========================================================="
-echo " Cloning repositories for Pixel 8 / 8 Pro / 8a (zuma)..."
-echo " Base Org: $BASE_URL (branch: seventeen)"
+echo " Cloning Pixel 8 series repositories for YAAP (seventeen)..."
+echo " Base Org: $BASE_URL"
 echo "=========================================================="
 
 for item in "${REPOS[@]}"; do
@@ -56,4 +56,4 @@ for item in "${REPOS[@]}"; do
 done
 
 echo ""
-echo "All repositories cloned successfully!"
+echo "All repositories cloned successfully for YAAP!"
