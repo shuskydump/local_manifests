@@ -1,15 +1,15 @@
 #!/usr/bin/env bash
-# Update and reset all 8 repositories from shuskydump
+# Update and reset all repositories from shuskydump
 
 REPOS=(
-    "device/google/akita:17.0"
-    "device/google/shusky:17.0"
-    "device/google/zuma:17.0"
+    "device/google/akita:seventeen"
+    "device/google/shusky:seventeen"
+    "device/google/zuma:seventeen"
     "device/google/akita-kernels:17.0"
     "device/google/shusky-kernels:17.0"
-    "vendor/google/akita:lineage-24.0"
-    "vendor/google/husky:lineage-24.0"
-    "vendor/google/shiba:lineage-24.0"
+    "vendor/google/akita:seventeen"
+    "vendor/google/husky:seventeen"
+    "vendor/google/shiba:seventeen"
 )
 
 echo "=========================================================="
@@ -21,7 +21,8 @@ for item in "${REPOS[@]}"; do
     if [ -d "$DEST/.git" ]; then
         echo "Updating $DEST ($BRANCH)..."
         git -C "$DEST" fetch origin "$BRANCH"
-        git -C "$DEST" reset --hard "origin/$BRANCH"
+        git -C "$DEST" checkout -B "$BRANCH" FETCH_HEAD
+        git -C "$DEST" reset --hard FETCH_HEAD
     else
         echo "Warning: $DEST does not exist."
     fi
