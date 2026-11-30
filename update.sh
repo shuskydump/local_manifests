@@ -2,6 +2,7 @@
 # Update and reset all repositories from shuskydump
 
 REPOS=(
+    "hardware/google/interfaces:seventeen"
     "device/google/akita:seventeen"
     "device/google/shusky:seventeen"
     "device/google/zuma:seventeen"

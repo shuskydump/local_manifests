@@ -6,6 +6,10 @@
           fetch="https://github.com/shuskydump"
           revision="seventeen" />
 
+  <!-- Google Interfaces with Pixel Display V23 -->
+  <remove-project name="platform/hardware/google/interfaces" />
+  <project name="android_hardware_google_interfaces" path="hardware/google/interfaces" remote="shuskydump" revision="seventeen" />
+
   <!-- Device Trees -->
   <project name="android_device_google_akita" path="device/google/akita" remote="shuskydump" revision="seventeen" />
   <project name="android_device_google_shusky" path="device/google/shusky" remote="shuskydump" revision="seventeen" />

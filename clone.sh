@@ -19,6 +19,7 @@ elif [ "$1" == "--shallow" ]; then
 fi
 
 REPOS=(
+    "android_hardware_google_interfaces:hardware/google/interfaces:seventeen"
     "android_device_google_akita:device/google/akita:seventeen"
     "android_device_google_shusky:device/google/shusky:seventeen"
     "android_device_google_zuma:device/google/zuma:seventeen"
